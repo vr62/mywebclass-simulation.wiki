@@ -14,28 +14,28 @@ Priority: Medium
 ## Tasks
 ## Task 1
 
-Title: Define Metrics for Measuring Deployment Times
-User Story: Measure Deployment Times
-Effort Estimate: 1 hour
-Assigned to: [Developer Name]
-T-shirt Size: XS
-Priority: Medium
-Status: To Do
+* Title: Define Metrics for Measuring Deployment Times
+* User Story: Measure Deployment Times
+* Effort Estimate: 1 hour
+* Assigned to: [Developer Name]
+* T-shirt Size: XS
+* Priority: Medium
+* Status: To Do
 
 ## Task 2
-Title: Measure Current Deployment Times
-User Story: Measure Deployment Times
-Effort Estimate: 2 hours
-Assigned to: [Developer Name]
-T-shirt Size: S
-Priority: Medium
-Status: To Do
+* Title: Measure Current Deployment Times
+* User Story: Measure Deployment Times
+* Effort Estimate: 2 hours
+* Assigned to: [Developer Name]
+* T-shirt Size: S
+* Priority: Medium
+* Status: To Do
 
 ## Task 3
-Title: Analyze Deployment Times and Identify Opportunities for Improvement
-User Story: Measure Deployment Times
-Effort Estimate: 3 hours
-Assigned to: [Developer Name]
-T-shirt Size: M
-Priority: Medium
-Status: To Do
+* Title: Analyze Deployment Times and Identify Opportunities for Improvement
+* User Story: Measure Deployment Times
+* Effort Estimate: 3 hours
+* Assigned to: [Developer Name]
+* T-shirt Size: M
+* Priority: Medium
+* Status: To Do
