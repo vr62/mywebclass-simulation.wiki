@@ -1,1 +1,1 @@
-Welcome to the MyWebClass-simulation wiki! 
+Welcome to the MyWebClass.org project wiki! This wiki serves as the central hub for all documentation and resources related to the project. Here, you'll find guides on how to set up the project, contribute to development, and deploy the website.
