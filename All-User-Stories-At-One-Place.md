@@ -1,37 +1,37 @@
-## User Stories for Epics in All Initiatives:
+## User Stories for Epics in All Initiatives (Customer or Business Point of View):
 
-## Eoic 1: Legal research and implementation:
-* a. As a website owner, I want to ensure that my website complies with all relevant laws and regulations to avoid legal issues.
-* b. As a website user, I want to feel confident that my privacy and rights are respected while using the website.
+## Legal research and implementation:
+* As a customer, I want to trust that the website I'm using complies with all relevant laws and regulations.
+* As a business, we need to ensure our website complies with all relevant laws and regulations to protect our reputation and avoid legal issues.
 
-## Epic 2: Internationalization research and implementation:
-* a. As a website owner, I want my website to be accessible to users worldwide, regardless of their language or location.
-* b. As a website user, I want to view and interact with the website in my native language and with appropriate regional settings.
+## Internationalization research and implementation:
+* As a customer, I want to view and interact with a website that supports my native language and regional settings.
+* As a business, we need our website to be accessible to users worldwide, regardless of their language or location, to expand our market reach and cater to a global audience.
 
-## Epic 3: SEO research and implementation:
-* a. As a website owner, I want my website to rank highly in search engine results to increase organic traffic.
-* b. As a website user, I want to easily find the website when searching for relevant information or services.
+## SEO research and implementation:
+* As a customer, I want to easily find the website when searching for relevant information or services.
+* As a business, we need our website to rank highly in search engine results to increase organic traffic and generate more leads.
 
-## Epic 4: Accessibility research and implementation:
-* a. As a website owner, I want my website to be accessible to users with disabilities, ensuring an inclusive online experience.
-* b. As a website user with disabilities, I want to navigate and interact with the website without encountering barriers.
+## Accessibility research and implementation:
+* As a customer with disabilities, I want to navigate and interact with the website without encountering barriers.
+* As a business, we need our website to be accessible to users with disabilities to ensure an inclusive online experience and comply with accessibility regulations.
 
-## Epic 5: Content template and homepage development:
-* a. As a website owner, I want a visually appealing and user-friendly content template and homepage to engage and retain visitors.
-* b. As a website user, I want a consistent and engaging design that helps me navigate and interact with the website.
+## Content template and homepage development:
+* As a customer, I want a consistent and engaging design that helps me navigate and interact with the website.
+* As a business, we need a visually appealing and user-friendly content template and homepage to engage and retain website visitors.
 
-## Epic 6: GDPR and Google Analytics integration:
-* a. As a website owner, I want to comply with GDPR while using Google Analytics to make data-driven decisions.
-* b. As a website user, I want control over my data and transparency regarding its collection and usage.
+## GDPR and Google Analytics integration:
+* As a customer, I want control over my data and transparency regarding its collection and usage.
+* As a business, we need to comply with GDPR while using Google Analytics to make data-driven decisions and improve our website's performance.
 
-## Epic 7: Automated testing and performance measurement:
-* a. As a website owner, I want to implement automated testing to ensure optimal website performance and user experience.
-* b. As a website user, I want a fast and responsive website that functions properly on my device and browser.
+## Automated testing and performance measurement:
+* As a customer, I want a fast and responsive website that functions properly on my device and browser.
+* As a business, we need to implement automated testing to ensure optimal website performance and user experience.
 
-## Epic 8: Deployment setup and optimization:
-* a. As a team member, I want a streamlined deployment process to efficiently track the sprint's progress and improve deployment times.
-* b. As a stakeholder, I want to monitor the progress of the project and ensure timely delivery.
+## Deployment setup and optimization:
+* As a customer, I want to see the progress and improvements made to the website in a timely manner.
+* As a business, we need a streamlined deployment process for our development team to efficiently track the sprint's progress and improve deployment times.
 
-## Epic 9: Installation and deployment documentation:
-* a. As a team member, I want clear and reliable documentation to install and deploy the project on my computer and development server.
-* b. As a stakeholder, I want the team to have easy access to installation and deployment documentation to streamline the development process.
+## Installation and deployment documentation:
+* As a customer, I want the development team to have easy access to the necessary documentation to ensure a smooth development process and a high-quality website.
+* As a business, we need clear and reliable documentation for our development team to install and deploy the project on their computers and development servers.
