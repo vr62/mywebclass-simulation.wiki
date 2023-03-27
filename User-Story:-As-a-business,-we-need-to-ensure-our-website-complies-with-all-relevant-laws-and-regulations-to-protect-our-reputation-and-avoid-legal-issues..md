@@ -17,46 +17,46 @@ Priority: High
 
 ## Tasks:
 ## Task 1:
-Task Title: Conduct legal research for website compliance
-User Story: Ensure Website Compliance with Laws and Regulations
-Effort Estimate: 2 days
-Assigned to: [Name]
-T-shirt Size: M
-Priority: High
-Status: To-Do
+* Task Title: Conduct legal research for website compliance
+* User Story: Ensure Website Compliance with Laws and Regulations
+* Effort Estimate: 2 days
+* Assigned to: [Name]
+* T-shirt Size: M
+* Priority: High
+* Status: To-Do
 
 ## Task2: 
-Task Title: Update website content to comply with legal requirements
-User Story: Ensure Website Compliance with Laws and Regulations
-Effort Estimate: 1 day
-Assigned to: [Name]
-T-shirt Size: S
-Priority: High
-Status: To-Do
+* Task Title: Update website content to comply with legal requirements
+* User Story: Ensure Website Compliance with Laws and Regulations
+* Effort Estimate: 1 day
+* Assigned to: [Name]
+* T-shirt Size: S
+* Priority: High
+* Status: To-Do
 
 ## Task 3: 
-Task Title: Create a privacy policy and terms of service
-User Story: Ensure Website Compliance with Laws and Regulations
-Effort Estimate: 2 days
-Assigned to: [Name]
-T-shirt Size: M
-Priority: High
-Status: To-Do
+* Task Title: Create a privacy policy and terms of service
+* User Story: Ensure Website Compliance with Laws and Regulations
+* Effort Estimate: 2 days
+* Assigned to: [Name]
+* T-shirt Size: M
+* Priority: High
+* Status: To-Do
 
 ## Task 4:
-Task Title: Implement user consent mechanism for data collection and usage
-User Story: Ensure Website Compliance with Laws and Regulations
-Effort Estimate: 1 day
-Assigned to: [Name]
-T-shirt Size: S
-Priority: High
-Status: To-Do
+* Task Title: Implement user consent mechanism for data collection and usage
+* User Story: Ensure Website Compliance with Laws and Regulations
+* Effort Estimate: 1 day
+* Assigned to: [Name]
+* T-shirt Size: S
+* Priority: High
+* Status: To-Do
 
 ## Task 5:
-Task Title: Obtain required licenses and certifications
-User Story: Ensure Website Compliance with Laws and Regulations
-Effort Estimate: 1 day
-Assigned to: [Name]
-T-shirt Size: S
-Priority: High
-Status: To-Do
+* Task Title: Obtain required licenses and certifications
+* User Story: Ensure Website Compliance with Laws and Regulations
+* Effort Estimate: 1 day
+* Assigned to: [Name]
+* T-shirt Size: S
+* Priority: High
+* Status: To-Do
